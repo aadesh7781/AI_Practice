@@ -1,11 +1,14 @@
-﻿.venv/
-__pycache__/
-*.pyc
-.env
-.env
-**/conversation_memory.db
+﻿# Environment variables
 .env
 .env.*
 !.env.example
 
+# Agent memory databases
+agent_memory.db
+04_ai_agents/conversation_history.db
 04_ai_agents/memory_data/
+01_llm_basics/conversation_memory.db
+
+# Python
+__pycache__/
+*.pyc
