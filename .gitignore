@@ -8,7 +8,7 @@ agent_memory.db
 04_ai_agents/conversation_history.db
 04_ai_agents/memory_data/
 01_llm_basics/conversation_memory.db
-05_langraph/sqlite_checkpointing.db
+05_langraph/sqlite_checkpoints.db
 
 # Python
 __pycache__/
