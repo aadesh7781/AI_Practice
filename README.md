@@ -15,7 +15,6 @@ Rather than focusing only on theoretical concepts or framework syntax, my approa
 5. **LangSmith & Evaluation** – Tracing, debugging, monitoring, and evaluating LLM applications.
 6. **Production AI Engineering** – FastAPI, asynchronous programming, Docker, deployment, security, and scalability.
 7. **Real-World AI Projects** – Building complete AI-powered applications and end-to-end solutions.
-
 ## Learning Philosophy
 
 **Build → Understand → Experiment → Debug → Integrate → Review → Document**
