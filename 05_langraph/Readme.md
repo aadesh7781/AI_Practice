@@ -102,4 +102,4 @@ This module follows a progressive, hands-on learning approach:
 4. Understand the execution flow.
 5. Apply the concept to practical AI agent workflows.
 
-The focus is on understanding the engineering decisions behind LangGraph rather than simply learning its syntax.
+The focus is on understanding the engineering decisions behind LangGraph rather than simply learning its syntax
